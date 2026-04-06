@@ -14,3 +14,9 @@
   - Engineers analyze it
 
 <img src="./images/architecture.png" width="800">
+
+<img src="./images/architecture2.png" width="800">
+
+## Node Exporter
+
+<img src="./images/node-exporter.png" width="600">
